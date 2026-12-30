@@ -1,16 +1,27 @@
-## Hi there 👋
+Hi, I'm Muhammad Riyaz 👋
 
-<!--
-**mdnawfalriyaz2009-collab/mdnawfalriyaz2009-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-Year Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Learning:
+
+- C Programming
+- Python
+- Web Development
+- Problem Solving
+
+🎯 My Goals:
+
+- Improve my programming skills
+- Build real-world projects
+- Learn new technologies
+- Contribute to open-source projects
+
+📫 Let's Connect:
+
+- LinkedIn: [Add your LinkedIn URL]
+
+---
+
+⭐ Learning something new every day!
