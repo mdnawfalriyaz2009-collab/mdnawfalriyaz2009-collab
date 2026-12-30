@@ -1,4 +1,4 @@
-Hi, I'm Muhammad Riyaz 👋
+Hi, I'm Muhammad Nawfal Riyaz 👋
 
 🎓 First-Year Computer Science Engineering Student
 
